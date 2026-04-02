@@ -1,0 +1,500 @@
+   21  git clone git@github.com:mayank-jain632/f2025_c_practice_test.git
+   22  make bin/orderlogs
+   23  make trex
+   24  make trex
+   25  make trike
+   26  make trex
+   27  make trex
+   28  git remote -v
+   29  make trike
+   30  make trex
+   31  make bin/orderlogs
+   32  bin/orderlogs testcases/all_new
+   33  bin/orderlogs -f testcases/all_new
+   34  bin/orderlogs -f testcases/all_old
+   35  gdb bin/orderlogs
+   36  make clean
+   37  make spinosaurus
+   38  make trike
+   39  gdb bin/orderlogs
+   40  make spinosaurus
+   41  make stego
+   42  bin/orderlogs testcases/tiny
+   43  bin/orderlogs -f testcases/tiny
+   44  ref_order -f testcases/tiny
+   45  chmod +x ref_order
+   46  ref_order -f testcases/tiny
+   47  gdb bin/orderlogs
+   48  make spinosaurus
+   49  make trike
+   50  make spinosaurus
+   51  make stego
+   52  make spinosaurus
+   53  make stego
+   54  make spinosaurus
+   55  make
+   56  make trex
+   57  make stego
+   58  make spinosaurus
+   59  make spinosaurus
+   60  make trex
+   61  make spinosaurus
+   62  make stego
+   63  gdb bin/orderlogs
+   64  make spinosaurus
+   65  make trike
+   66  gdb bin/orderlogs
+   67  make spinosaurus
+   68  make trike
+   69  make raptor
+   70  gdb bin/orderlogs
+   71  make spinosaurus
+   72  make stego
+   73  cd ..
+   74  git clone https://github.com/RishikKolpekwar/bfall2025
+   75  git clone https://github.com/RishikKolpekwar/bfall2025
+   76  git clone https://github.com/RishikKolpekwar/bfall2025
+   77  git clone https://github.com/RishikKolpekwar/bfall2025
+   78  git clone git@github.com:RishikKolpekwar/bfall2025.git
+   79  git clone git@github.com:RishikKolpekwar/fall2025-c-master.git
+   80  make trex
+   81  git remote -v
+   82  bin/reorder
+   83  bin/orderlogs
+   84  bin/orderlogs -f
+   85  bin/orderlogs -f testcases/all_new
+   86  make spinosaurus
+   87  make trike
+   88  gdb bin/orderlogs
+   89  make spinosaurus
+   90  make raptor
+   91  make stego
+   92  chmod +x ref_order
+   93  make stego
+   94  bin/orderlogs -f testcases/all_new
+   95  ref_order -f testcases/all_new
+   96  make spinosaurus
+   97  make trike
+   98  gdb bin/orderlogs
+   99  make spinosaurus
+  100  make trike
+  101  make stego
+  102  bin/orderlogs -f testcases/all_new
+  103  gdb bin/orderlogs
+  104  make spinosaurus
+  105  make trike
+  106  make stego
+  107  ref_order -f testcases/all_new
+  108  bin/orderlogs -f testcases/all_new
+  109  gdb bin/orderlogs
+  110  make spinosaurus
+  111  make trike
+  112  make stego
+  113  git remote -v
+  114  make trex
+  115  make trex
+  116  make trex
+  117  bin/orderlogs -f testcases/all_new
+  118  make spinosaurus
+  119  make trike
+  120  gdb bin/orderlogs
+  121  make spinosaurus
+  122  make trex
+  123  make stego
+  124  bin/orderlogs -f testcases/all_new
+  125  ref_order -f testcases/all_new
+  126  ref_order +x chmod
+  127  chmod +x ref.order
+  128  chmod +x ref_order
+  129  ref_order -f testcases/all_new
+  130  bin/orderlogs -f testcases/all_new
+  131  gdb bin/orderlogs
+  132  make trike
+  133  make spinosaurus
+  134  make trike
+  135  gdb bin/orderlogs
+  136  make spinosaurus
+  137  make trike
+  138  make stego
+  139  history > shell_logs.txt
+  140  git add .
+  141  git commit -m "test"
+  142  git push
+  143  make spinosaurus
+  144  make spinosaurus
+  145  make trex
+  146  bin/orderlogs -f testcases/all_new
+  147  make bin/sb
+  148  make
+  149  make subway
+  150  make bin/sb
+  151  bin/sb
+  152  bin/sb -i testcases/catdel.trace
+  153  ref_sb -i testcases/catdel.trace
+  154  chmod +x ref_sb
+  155  ref_sb -i testcases/catdel.trace
+  156  gdb bin/sb
+  157  make snarfs
+  158  make potbelly
+  159  gdb bin/sb
+  160  make snarfs
+  161  make potbelly
+  162  make snarfs
+  163  make potbelly
+  164  make cheba
+  165  ref_sb -i testcases/catdel.trace
+  166  bin/sb -i testcases/catdel.trace
+  167  gdb bin/sb
+  168  make snarfs
+  169  make potbelly
+  170  make sammy
+  171  make potbelly
+  172  make snarfs
+  173  make potbelly
+  174  make potbelly
+  175  gdb bin/sb
+  176  make snarfs
+  177  make potbelly
+  178  make cheba
+  179  make potbelly
+  180  make cheba
+  181  gdb bin/
+  182  y
+  183  make potbelly
+  184  make snarfs
+  185  make potbelly
+  186  gdb bin/sb
+  187  git clone git@github.com:RishikKolpekwar/string-builder-fall2025.git
+  188  git clone git@github.com:cs429-sp2026/shared-repo-round1-RishikKolpekwar.git
+  189  time_left.sh
+  190  make all
+  191  make bin/treap
+  192  bin/treap testcases/alpha
+  193  bin/treap -i testcases/alpha
+  194  ref_treap -i testcases/alpha
+  195  make clean
+  196  make debug
+  197  gdb bin/treap
+  198  make clean
+  199  make check
+  200  ref_treap -i testcases/alpha
+  201  bin/treap -i testcases/alpha
+  202  gdb bin/treap
+  203  make debug
+  204  gdb bin/treap
+  205  time_left.sh
+  206  gdb bin/treap
+  207  time_left.sh
+  208  gdb bin/treap
+  209  make clean
+  210  make debug
+  211  make check
+  212  gdb bin/treap
+  213  make clean
+  214  make debug
+  215  make check
+  216  time_left.sh
+  217  gdb bin/treap
+  218  make clean
+  219  time_left.sh
+  220  make check
+  221  gdb bin/treap
+  222  ref_treap -i testcases/alpha
+  223  bin/treap -i testcases/alpha
+  224  time_left.sh
+  225  make all
+  226  bin/treap -i testcases/alpha
+  227  ref_treap -i testcases/alpha
+  228  make all
+  229  bin/treap -i testcases/alpha
+  230  time_left.sh
+  231  time_left.sh
+  232  make all
+  233  bin/treap -i testcases/alpha
+  234  ref_treap -i testcases/alpha
+  235  make all
+  236  time_left.sh
+  237  make all
+  238  ref_treap -i testcases/alpha
+  239  bin/treap -i testcases/alpha
+  240  make all
+  241  bin/treap -i testcases/alpha
+  242  time_left.sh
+  243  time_left.sh
+  244  make check
+  245  make all
+  246  bin/treap -i testcases/alpha
+  247  ref_treap -i testcases/alpha
+  248  time_left.sh
+  249  make all
+  250  ref_treap -i testcases/alpha
+  251  bin/treap -i testcases/alpha
+  252  history > shell_logs.txt
+  253  git add .
+  254  git commit -m "p"
+  255  git push
+  256  ./DELETE_AND_TURNIN
+  257  time_left.sh
+  258  ./DELETE_AND_TURNIN
+  259  chmod +x ./DELETE_AND_TURNIN
+  260  ./DELETE_AND_TURNIN
+  261  make check
+  262  git clone git@github.com:cs429-sp2026/ac-lab-RishikKolpekwar.git
+  263  q
+  264  ls -a
+  265  ls
+  266  ld
+  267  ls
+  268  cd mastery-version-f/
+  269  claude
+  270  cd ..
+  271  claude
+  272  claude
+  273  claude
+  274  make
+  275  make week1
+  276  bin/test-hw 
+  277  make week1
+  278  make week1 && bin/test-hw
+  279  make week1 && bin/test-hw
+  280  make week1 && bin/test-hw
+  281  git add .
+  282  git commit -m "alu + cond_holds"
+  283  git push
+  284  git pull
+  285  git pull --no-rebase
+  286  git add .
+  287  git commit -m "combined pt + rk first 4"
+  288  git push
+  289  cd ..
+  290  pwd 
+  291  ls 
+  292  cd se-lab-pt-rk/
+  293  make
+  294  tidy test clean
+  295  clean
+  296  make
+  297  claude
+  298  make week1 && bin/test-hw
+  299  git clone git@github.com:RishikKolpekwar/version-h.git
+  300  cd version-h/
+  301  make
+  302  make clean
+  303  make debug
+  304  gdb mini_ci
+  305  gdb bin/a.out
+  306  clean
+  307  clear
+  308  make debug
+  309  gdb bin/a.out
+  310  make debug
+  311  gdb bin/a.out
+  312  make check
+  313  make debug
+  314  gdb bin/a.out
+  315  make debug
+  316  gdb bin/a.out
+  317  make debug
+  318  gdb bin/a.out
+  319  make debug
+  320  gdb bin/a.out
+  321  make debug
+  322  gdb bin/a.out
+  323  make check
+  324  gdb bin/a.out
+  325  make
+  326  make debug
+  327  make check
+  328  make
+  329  make check
+  330  make
+  331  make check
+  332  make
+  333  make check
+  334  make
+  335  make check
+  336  make
+  337  make check
+  338  make
+  339  make check
+  340  make
+  341  make check
+  342  make
+  343  make check
+  344  make
+  345  make check
+  346  gdb bin/a.out
+  347  make
+  348  make debug
+  349  clear
+  350  make
+  351  make debug
+  352  gdb bin/a.out
+  353  make
+  354  make debug
+  355  make clean
+  356  make debug
+  357  gdb bin/a.out
+  358  make
+  359  make clean
+  360  make debug
+  361  gdb bin/a.out
+  362  git pull
+  363  gdb bin/a.out
+  364  rm -rf 
+  365  make clean
+  366  make debug
+  367  gdb bin/a.out
+  368  rm -rf 
+  369  make 
+  370  make clean
+  371  make debug
+  372  make check
+  373  gdb bin/a.out
+  374  make 
+  375  make clean
+  376  make debug
+  377  make check
+  378  make 
+  379  make clean
+  380  make debug
+  381  make check
+  382  make 
+  383  make clean
+  384  make debug
+  385  make check
+  386  make 
+  387  make comp
+  388  make check
+  389  make 
+  390  make comp
+  391  print ref.out
+  392  ref.out
+  393  make check
+  394  make comp
+  395  chmod +x ref.out
+  396  make 
+  397  make check
+  398  make comp
+  399  git pull
+  400  make week1 && bin/test-hw
+  401  make week1 && bin/test-hw
+  402  make week1 && bin/test-hw
+  403  make week1 && bin/test-hw
+  404  bin/test-hw
+  405  bin/test-hw -v 1
+  406  bin/test-hw -v 2
+  407  make week1 && bin/test-hw
+  408  bin/test-hw
+  409  bin/test-hw -v 2
+  410  bin/test-hw -v 1
+  411  bin/test-hw -v 2
+  412  make week1 && bin/test-hw
+  413  git add .
+  414  git commit -m "wk1 completeeee"
+  415  git push
+  416  git clone git@github.com:RishikKolpekwar/f2025-e2-d-attempt2.git
+  417  cat README.md
+  418  git clone git@github.com:RishikKolpekwar/alphamasterzipcltp-attempt2.git
+  419  git remote -v
+  420  make
+  421  make subway
+  422  make sammy
+  423  make subway
+  424  bin/sb -i testcases/catdel.trace
+  425  make mikes
+  426  make potbelly
+  427  make snarfa
+  428  make snarfs
+  429  make subway
+  430  make cheba
+  431  bin/sb
+  432  make scholtzkeys
+  433  make subway
+  434  bin/sb
+  435  bin/sb -i testcases/catdel.trace
+  436  make cheba
+  437  gdb bin/sb
+  438  make subway
+  439  make potbelly
+  440  gdb bin/sb
+  441  make snarfs
+  442  make subway
+  443  make potbelly
+  444  gdb bin/sb
+  445  make subway
+  446  make snarfs
+  447  make subway
+  448  make potbelly
+  449  make cheba
+  450  gdb bin/sb
+  451  make subway
+  452  make subway
+  453  make snarfs
+  454  make subway
+  455  make potbelly
+  456  gdb bin/sb
+  457  make snarfs
+  458  make potbelly
+  459  gdb bin/sb
+  460  make subway
+  461  make snarfs
+  462  make potbelly
+  463  make cheba
+  464  chmod +x ref_sb
+  465  make cheba
+  466  make subway
+  467  make snarfs
+  468  make potbelly
+  469  gdb bin/sb
+  470  make potbelly
+  471  make cheba
+  472  make snarfs
+  473  make subway
+  474  make potbelly
+  475  make snarfs
+  476  make potbelly
+  477  make cheba
+  478  make stitch
+  479  make cobra
+  480  make lilo
+  481  make nani
+  482  chmod +x trie_ref
+  483  make nani
+  484  bin/second_trie 
+  485  bin/second_trie -w testcases/dinosaurs.in
+  486  trie_ref -w testcases/dinosaurs.in
+  487  gdb bin/second_trie
+  488  make stitch
+  489  make nani
+  490  history
+  491  history > shell_logs.txt
+  492  git add .
+  493  git commit -m "done?"
+  494  git push
+  495  make nani
+  496  cd ..
+  497  rm -rf alphamasterzipcltp-attempt2/
+  498  git clone git@github.com:RishikKolpekwar/beta-master-cltpattempt2.git
+  499  make moana
+  500  make nalo
+  501  make moana
+  502  bin/second_trie
+  503  bin/second_trie -f testcases/dinosaurs.in
+  504  gdb bin/second_trie
+  505  make nalo
+  506  make maui
+  507  gdb bin/second_trie
+  508  make nalo
+  509  make moana
+  510  make tamatoa
+  511  chmod +x trie_ref
+  512  make tamatoa
+  513  make nalo
+  514  make maui
+  515  bin/second_trie -f testcases/dinosaurs.in
+  516  gdb bin/second_trie
+  517  make nalo
+  518  make moana
+  519  make tamatoa
+  520  history > shell_logs.txt
